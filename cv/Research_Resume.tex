@@ -1,6 +1,6 @@
 \documentclass[11pt,letterpaper]{article}
 
-\usepackage[left=0.67in,right=0.67in,top=0.54in,bottom=0.51in]{geometry}
+\usepackage[left=0.64in,right=0.64in,top=0.45in,bottom=0.43in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{microtype}
@@ -28,14 +28,14 @@
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
 \raggedbottom
-\linespread{1.03}
+\linespread{1.0}
 
 \newcommand{\resumesection}[1]{%
-  \par\addvspace{9pt}%
+  \par\addvspace{7.5pt}%
   {\large\bfseries #1}\par\nobreak
   \vspace{2pt}%
   {\color{rulegray}\hrule height 0.5pt}%
-  \nobreak\vspace{4pt}%
+  \nobreak\vspace{3.5pt}%
 }
 \newcommand{\datedline}[2]{%
   \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
@@ -52,9 +52,9 @@
       \fi
     }{\bfseries #3}%
     {\small\color{muted}#4\par}%
-    #5\par
+    \if\relax\detokenize{#5}\relax\else #5\par\fi
   \end{samepage}%
-  \addvspace{5pt}%
+  \addvspace{3.5pt}%
 }
 
 \begin{document}
@@ -130,7 +130,7 @@ Initiated the transformer copying project, studying how models copy strings with
   {How Much Do You Trust A Dog? Quantifying Hint-Following in Reasoning Language Models}
   {Preprint, 2026}
   {Anxin Guo, Chirag Pabbaraju, Sara Ahmadian, Kamesh Munagala, and Aravindan Vijayaraghavan}
-  {}
+  {Showed that hint-induced answer shifts in reasoning LLMs are well-characterized by an exponential tilt (approximately constant mean log-odds shift), persisting even when hint sources are declared inaccurate or explicitly distrusted.}
 
 \resumesection{Honors and Talks}
 \datedline{\textbf{Ph.D. Student Research Award}, Department of Computer Science, Northwestern University}{2024-2025}
