@@ -1,0 +1,140 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[left=0.67in,right=0.67in,top=0.54in,bottom=0.51in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{ink}{HTML}{18212A}
+\definecolor{muted}{HTML}{414A55}
+\definecolor{rulegray}{HTML}{B5BEC7}
+\definecolor{linkblue}{HTML}{234D73}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkblue,
+  pdftitle={Anxin (Bob) Guo - Research Resume},
+  pdfauthor={Anxin (Bob) Guo},
+  pdfsubject={Selected research, education, experience, and honors}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+\linespread{1.03}
+
+\newcommand{\resumesection}[1]{%
+  \par\addvspace{9pt}%
+  {\large\bfseries #1}\par\nobreak
+  \vspace{2pt}%
+  {\color{rulegray}\hrule height 0.5pt}%
+  \nobreak\vspace{4pt}%
+}
+\newcommand{\datedline}[2]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
+    #1 & \small\color{muted}#2
+  \end{tabularx}\par
+}
+\newcommand{\paper}[5]{%
+  \begin{samepage}
+    \datedline{%
+      \if\relax\detokenize{#1}\relax
+        \textbf{#2}%
+      \else
+        \href{#1}{\textbf{#2}}%
+      \fi
+    }{\bfseries #3}%
+    {\small\color{muted}#4\par}%
+    #5\par
+  \end{samepage}%
+  \addvspace{5pt}%
+}
+
+\begin{document}
+\color{ink}
+{\fontsize{28}{31}\selectfont\bfseries Anxin (Bob) Guo\par}
+\vspace{2pt}
+{\large Theoretical Computer Science and Foundations of Machine Learning\par}
+\vspace{4pt}
+\href{mailto:anxinbguo@gmail.com}{anxinbguo@gmail.com}
+\enspace\textbar\enspace
+\href{https://anxin-bob-guo.org/}{anxin-bob-guo.org}
+\enspace\textbar\enspace
+\href{https://scholar.google.com/citations?hl=en&user=sdVAz6YAAAAJ}{Google Scholar}
+
+\resumesection{Education}
+\datedline{\textbf{Northwestern University}, Ph.D. in Computer Science}{Sep 2023 - Jun 2028 (expected)}
+Advised by Aravindan Vijayaraghavan\par
+\vspace{2pt}
+\datedline{\textbf{Northwestern University}, B.A. in Mathematics and M.S. in Computer Science}{Sep 2019 - Jun 2023}
+
+\resumesection{Research Experience}
+\datedline{\textbf{University of Chicago}, IDEAL-funded exchange with Chao Gao}{Summer 2026}
+Studied statistical properties of in-context learning.\par
+\vspace{4pt}
+\datedline{\textbf{Toyota Technological Institute at Chicago}, IDEAL-funded exchange with Zhiyuan Li}{Summer 2025}
+Initiated the transformer copying project, studying how models copy strings with long repetitions.\par
+
+\resumesection{Selected Research}
+\paper
+  {https://arxiv.org/abs/2602.00906}
+  {Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing}
+  {ICML 2026 (Spotlight)}
+  {Anxin Guo and Jingwei Li}
+  {Proved a rate-distortion theorem for sparse factual memorization, explaining why space-optimal predictors can hallucinate with high confidence under log-loss.}
+
+\paper
+  {https://arxiv.org/abs/2411.14349}
+  {Agnostic Learning of Arbitrary ReLU Activation under Gaussian Marginals}
+  {COLT 2025}
+  {Anxin Guo and Aravindan Vijayaraghavan}
+  {Gave a polynomial-time statistical query (SQ) algorithm for agnostically learning an arbitrarily biased ReLU neuron, and proved a separation between general and correlational SQ.}
+
+\paper
+  {https://arxiv.org/abs/2402.11741}
+  {To Store or Not to Store: A Graph-Theoretic Approach for Dataset Versioning}
+  {IPDPS 2024}
+  {Anxin Guo, Jingwei Li, Pattara Sukprasert, Samir Khuller, Amol Deshpande, and Koyel Mukherjee}
+  {Developed graph algorithms for dataset versioning. On one GitHub version graph, a dynamic programming heuristic reduced total retrieval cost by nearly three orders of magnitude relative to the prior heuristic at comparable storage budgets.}
+
+\paper
+  {https://arxiv.org/abs/2610.26722}
+  {Copying Under Repetition: From Prefix Matching to Position Hashing}
+  {Preprint, 2026}
+  {Anxin Guo, Tianlong Huang, Chenxiao Yang, and Zhiyuan Li}
+  {Designed a two-layer transformer that copies strings up to a prescribed length and stops exactly at the end. In synthetic tests, training on strings up to 2,000 tokens yielded near-perfect copying at 5,000.}
+
+\paper
+  {}
+  {Regularized Transport Weights: a Principled Approach for Active~Domain~Adaptation}
+  {Manuscript}
+  {Anxin Guo, Tanmay Sinha, Dionysis Arvanitakis, Vaidehi Srinivas,\newline Alex Drlica-Wagner, Alexander Ji, and Aravindan Vijayaraghavan}
+  {Used regularized transport to select target queries and reweight source and newly labeled examples.}
+
+\paper
+  {https://anxin-bob-guo.org/assets/papers/approximate-syzygies.pdf}
+  {Approximate Syzygies of Smoothed Polynomials and Applications}
+  {Manuscript}
+  {Aditya Bhaskara, Anxin Guo, Tanmay Sinha, Vaidehi Srinivas, and Aravindan Vijayaraghavan}
+  {}
+
+\paper
+  {https://arxiv.org/abs/2610.32055}
+  {How Much Do You Trust A Dog? Quantifying Hint-Following in Reasoning Language Models}
+  {Preprint, 2026}
+  {Anxin Guo, Chirag Pabbaraju, Sara Ahmadian, Kamesh Munagala, and Aravindan Vijayaraghavan}
+  {}
+
+\resumesection{Honors and Talks}
+\datedline{\textbf{Ph.D. Student Research Award}, Department of Computer Science, Northwestern University}{2024-2025}
+\datedline{\textbf{Simons Institute}, student spotlight on hallucination and space-optimality}{Oct 2026}
+\datedline{\textbf{Google AI Study Group}, invited talk on hallucination and space-optimality}{Sep 2026}
+
+\end{document}
