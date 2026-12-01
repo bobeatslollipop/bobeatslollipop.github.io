@@ -51,11 +51,13 @@
         \href{#1}{\textbf{#2}}%
       \fi
     }{\bfseries #3}%
-    {\small\color{muted}#4\par}%
-    \if\relax\detokenize{#5}\relax\else #5\par\fi
+    {\leftskip=0.8em
+      {\small\color{muted}#4\par}%
+      \if\relax\detokenize{#5}\relax\else #5\par\fi}%
   \end{samepage}%
-  \addvspace{3.5pt}%
+  \addvspace{5pt}%
 }
+\newcommand{\me}{\textcolor{ink}{\textbf{Anxin Guo}}}
 
 \begin{document}
 \color{ink}
@@ -87,49 +89,49 @@ Initiated the transformer copying project, studying how models copy strings with
   {https://arxiv.org/abs/2602.00906}
   {Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing}
   {ICML 2026 (Spotlight)}
-  {Anxin Guo and Jingwei Li}
+  {\me{} and Jingwei Li}
   {Proved a rate-distortion theorem for sparse factual memorization, explaining why space-optimal predictors can hallucinate with high confidence under log-loss.}
 
 \paper
   {https://arxiv.org/abs/2411.14349}
   {Agnostic Learning of Arbitrary ReLU Activation under Gaussian Marginals}
   {COLT 2025}
-  {Anxin Guo and Aravindan Vijayaraghavan}
+  {\me{} and Aravindan Vijayaraghavan}
   {Gave a polynomial-time statistical query (SQ) algorithm for agnostically learning an arbitrarily biased ReLU neuron, and proved a separation between general and correlational SQ.}
 
 \paper
   {https://arxiv.org/abs/2402.11741}
   {To Store or Not to Store: A Graph-Theoretic Approach for Dataset Versioning}
   {IPDPS 2024}
-  {Anxin Guo, Jingwei Li, Pattara Sukprasert, Samir Khuller, Amol Deshpande, and Koyel Mukherjee}
+  {\me{}, Jingwei Li, Pattara Sukprasert, Samir Khuller, Amol Deshpande, and Koyel Mukherjee}
   {Developed graph algorithms for dataset versioning. On one GitHub version graph, a dynamic programming heuristic reduced total retrieval cost by nearly three orders of magnitude relative to the prior heuristic at comparable storage budgets.}
 
 \paper
   {https://arxiv.org/abs/2610.26722}
   {Copying Under Repetition: From Prefix Matching to Position Hashing}
   {Preprint, 2026}
-  {Anxin Guo, Tianlong Huang, Chenxiao Yang, and Zhiyuan Li}
+  {\me{}, Tianlong Huang, Chenxiao Yang, and Zhiyuan Li}
   {Designed a two-layer transformer that copies strings up to a prescribed length and stops exactly at the end. In synthetic tests, training on strings up to 2,000 tokens yielded near-perfect copying at 5,000.}
 
 \paper
   {https://arxiv.org/abs/2611.39072}
   {Regularized Transport Weights: A Principled Approach for Active~Domain~Adaptation}
   {Preprint, 2026}
-  {Anxin Guo, Tanmay Sinha, Dionysis Arvanitakis, Vaidehi Srinivas,\newline Alex Drlica-Wagner, Alexander Ji, and Aravindan Vijayaraghavan}
+  {\me{}, Tanmay Sinha, Dionysis Arvanitakis, Vaidehi Srinivas,\newline Alex Drlica-Wagner, Alexander Ji, and Aravindan Vijayaraghavan}
   {Used regularized transport to select target queries and reweight source and newly labeled examples.}
 
 \paper
   {https://anxin-bob-guo.org/assets/papers/approximate-syzygies.pdf}
   {Approximate Syzygies of Smoothed Polynomials and Applications}
   {Manuscript}
-  {Aditya Bhaskara, Anxin Guo, Tanmay Sinha, Vaidehi Srinivas, and Aravindan Vijayaraghavan}
+  {Aditya Bhaskara, \me{}, Tanmay Sinha, Vaidehi Srinivas, and Aravindan Vijayaraghavan}
   {}
 
 \paper
   {https://arxiv.org/abs/2610.32055}
   {How Much Do You Trust A Dog? Quantifying Hint-Following in Reasoning Language Models}
   {Preprint, 2026}
-  {Anxin Guo, Chirag Pabbaraju, Sara Ahmadian, Kamesh Munagala, and Aravindan Vijayaraghavan}
+  {\me{}, Chirag Pabbaraju, Sara Ahmadian, Kamesh Munagala, and Aravindan Vijayaraghavan}
   {Showed that hint-induced answer shifts in reasoning LLMs are well-characterized by an exponential tilt (approximately constant mean log-odds shift), persisting even when hint sources are declared inaccurate or explicitly distrusted.}
 
 \resumesection{Honors and Talks}

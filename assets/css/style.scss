@@ -392,11 +392,19 @@ a:focus-visible {
   font-weight: 650;
 }
 
-/* ------------------------- publication rows ----------------------- */
+/* ------------------------- publication cards ---------------------- */
 
+/* Static cards (not clickable): a hairline border and the surface tone
+   separate each paper from the page background, with no hover effect. */
 .paper {
-  padding: 21px 0;
-  border-bottom: 1px solid var(--line-soft);
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.paper + .paper {
+  margin-top: 14px;
 }
 
 .paper-title {
@@ -561,10 +569,10 @@ a.person:focus-visible {
   color: var(--accent-strong);
 }
 
-.paper-summary {
-  margin: 13px 0 2px;
-  padding: 13px 16px;
-  border-left: 2px solid var(--accent-line);
+.paper .paper-summary {
+  margin: 14px 0 0;
+  padding: 13px 0 0;
+  border-top: 1px solid var(--line-soft);
   font-size: 14px;
   line-height: 1.68;
 }
@@ -612,6 +620,12 @@ a.person:focus-visible {
 
 .dated > .entry-meta {
   margin-top: 0;
+}
+
+.paper > .entry-meta {
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.6;
 }
 
 .date {
@@ -844,8 +858,12 @@ a.person:focus-visible {
     font-size: 15.8px;
   }
 
-  .paper-summary {
-    padding: 12px 13px;
+  .paper {
+    padding: 15px 16px;
+  }
+
+  .paper .paper-summary {
+    padding: 12px 0 0;
   }
 
   .paper-title,
