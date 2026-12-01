@@ -71,11 +71,15 @@ Before beginning my PhD studies at Northwestern University, I completed both my 
 <p class="paper-summary" id="summary-syzygies">A linear system can be sensitive to small errors when a combination of its columns almost cancels out. We study the same phenomenon for polynomials. After small random perturbations, we show that nearly canceling combinations are close to Koszul syzygies, simple exact cancellations that come from the fact that multiplication commutes. This answers an open question about efficiently decomposing a noisy sum of powers of polynomials in the smoothed setting <a href="https://arxiv.org/pdf/2208.00122#page=6">[BHKX22]</a>. We also establish robust uniqueness of symmetric third-order tensor decompositions at superlinear rank under small random perturbations, addressing an open question raised in <a href="https://proceedings.mlr.press/v35/bhaskara14a.pdf#page=3">[BCV14]</a>.</p>
 </article>
 
-<div class="paper">
-<span class="paper-title">Regularized Transport Weights: A Principled Approach for Active Domain Adaptation</span>
+<article class="paper">
+<span class="paper-title" id="paper-rtw">Regularized Transport Weights: A Principled Approach for Active Domain Adaptation</span>
 <span class="paper-authors"><strong>Anxin Guo</strong>, <a href="https://tanmaysinha18.github.io/">Tanmay Sinha</a>, <a href="https://dion11ar.github.io/">Dionysis Arvanitakis</a>, <a href="https://vaidehi8913.github.io/">Vaidehi Srinivas</a>, <a href="https://kadrlica.github.io/">Alex Drlica-Wagner</a>, <a href="https://www.alexji.com/">Alexander Ji</a>, and <a href="https://users.cs.northwestern.edu/~aravindv/">Aravindan Vijayaraghavan</a>.</span>
-<span class="paper-meta"><span class="venue">Preprint, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2611.39072">arXiv</a></span></span>
-</div>
+<span class="paper-meta">
+<span class="venue">Preprint, 2026</span>
+<span class="paper-links"><button class="summary-toggle" type="button" aria-expanded="true" aria-controls="summary-rtw" aria-describedby="paper-rtw">Summary</button><a href="https://arxiv.org/abs/2611.39072">arXiv</a></span>
+</span>
+<p class="paper-summary" id="summary-rtw">For active domain adaptation, we propose a task-agnostic regularized transport objective that jointly selects target queries and sample weights, balancing target coverage against placing too much weight on a few examples. We prove a generalization bound and show that the objective remains supermodular even with regularization, giving a simple greedy algorithm with a provable approximation guarantee. On standard domain-adaptation benchmarks, our method matches or outperforms prior baselines, improving accuracy by 14&ndash;20 percentage points over source-only training with 50 queries on three mini-DomainNet tasks.</p>
+</article>
 
 <div class="paper">
 <span class="paper-title">New Tools for Smoothed Analysis: Least Singular Value Bounds for Random Matrices with Dependent Entries</span>
