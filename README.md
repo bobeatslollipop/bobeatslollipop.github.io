@@ -166,11 +166,4 @@ Before beginning my PhD studies at Northwestern University, I completed both my 
 
 ## Miscellaneous
 
-I have written three articles on 知乎 about theoretical computer science. Here is the [link](https://zhuanlan.zhihu.com/p/643661983).
-
-<details>
-<summary>More personal notes</summary>
-
-<p>I grew up in Beijing and still have a soft spot for its subway system and shared bicycles.</p>
-
-</details>
+I grew up in Beijing and still have a soft spot for its subway system and shared bicycles. Outside of research, I enjoy playing basketball. I have also written [three Chinese articles](https://zhuanlan.zhihu.com/p/643661983) about theoretical computer science.
