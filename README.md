@@ -166,4 +166,4 @@ Before beginning my PhD studies at Northwestern University, I completed both my 
 
 ## Miscellaneous
 
-I grew up in Beijing and still have a soft spot for its subway system and shared bicycles. Outside of research, I enjoy playing basketball. I have also written [three Chinese articles](https://zhuanlan.zhihu.com/p/643661983) about theoretical computer science.
+I grew up in Beijing and still have a soft spot for its subway system and shared bicycles. Outside of research, I enjoy playing basketball. I have also written [three Chinese articles on 知乎](https://zhuanlan.zhihu.com/p/643661983) about theoretical computer science.
